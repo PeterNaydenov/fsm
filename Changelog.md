@@ -2,6 +2,12 @@
 
 
 
+### 6.1.1 ( 2026-12-22 )
+- [x] Dependency update. Ask-for-promise@3.2.2;
+- [x] Dependency update. Dt-toolbox@8.1.4;
+
+
+
 ### 6.1.0 ( 2026-10-19)
 - [x] Dependency update: @peter.naydenov/dt-queries@2.0.0;
 
