@@ -51,7 +51,7 @@
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.1.0",
-    "@rollup/plugin-terser": "^1.0.0",
+    "@rollup/plugin-terser": "^1.1.0",
     "@vitest/coverage-v8": "^5.0.5",
     "rollup": "^5.2.0",
     "typescript": "^7.1.2",
